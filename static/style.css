@@ -1,0 +1,195 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #292238;
+    background: linear-gradient(
+        120deg,
+        #c7a4ff,
+        #ffffff 48%,
+        #d8c0ff
+    );
+    padding: 30px 20px;
+}
+
+header {
+    text-align: center;
+    margin: 20px 0 35px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: -2px;
+}
+
+header h1 span {
+    color: #9861e8;
+}
+
+header p {
+    color: #777080;
+    margin-top: 8px;
+}
+
+main {
+    max-width: 650px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.75);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(90, 50, 130, 0.12);
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-size: 14px;
+    background: #eee6fa;
+    color: #49365e;
+}
+
+button:hover {
+    background: #dfcef8;
+}
+
+.tab {
+    flex: 1;
+}
+
+.tab.active {
+    background: #a879ed;
+    color: white;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #81788c;
+}
+
+.outfit-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    touch-action: pan-y;
+}
+
+.clothing-slot {
+    background: #f5effd;
+    border-radius: 16px;
+    padding: 12px;
+    text-align: center;
+    min-width: 0;
+}
+
+.clothing-slot span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    color: #8c6bb1;
+}
+
+.clothing-slot img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.clothing-slot button {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.outfit-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+#generateButton {
+    background: #9861e8;
+    color: white;
+}
+
+#message {
+    text-align: center;
+    margin-top: 20px;
+    color: #81788c;
+    font-size: 13px;
+}
+
+#uploadForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #e0d4ef;
+    border-radius: 10px;
+    background: white;
+}
+
+#uploadForm button {
+    background: #9861e8;
+    color: white;
+}
+
+#wardrobeGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.wardrobe-item {
+    background: #f5effd;
+    border-radius: 12px;
+    padding: 8px;
+    text-align: center;
+}
+
+.wardrobe-item img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 500px) {
+    .outfit-card {
+        grid-template-columns: 1fr;
+    }
+
+    .clothing-slot img {
+        height: 180px;
+    }
+}

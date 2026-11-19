@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5e796628268842ce8b5e53b8b0f56a5d",
+    "category": "top",
+    "image": "/static/uploads/7382b040e9154d128479079228f2c878.jpg"
+  },
+  {
+    "id": "69e4b27da14943b186b4d62f4fe3ca46",
+    "category": "shoes",
+    "image": "/static/uploads/9bef3b4017cb40acac3e8316bf18f2f3.jpg"
+  },
+  {
+    "id": "b9b99e7f95314bf78b66cb788090ade4",
+    "category": "top",
+    "image": "/static/uploads/2cd4444bb19c4ff698f2548f87999f81.jpg"
+  },
+  {
+    "id": "c5cd475f14b94c68aa3197b69b4b79d6",
+    "category": "bottom",
+    "image": "/static/uploads/e1ef6c3376984d3b96cb7217bb88164c.jpg"
+  },
+  {
+    "id": "b06b784e71ca4a16a52fe4ccf0445b70",
+    "category": "top",
+    "image": "/static/uploads/225e93581cd24aefa95651b4a93a4041.jpg"
+  },
+  {
+    "id": "82097c1105f44acc89331e72a980f76c",
+    "category": "bottom",
+    "image": "/static/uploads/0fbcf11a45c640a98715953f3621b4c7.jpg"
+  },
+  {
+    "id": "ce63c1adc0594bf0b8651c192c169f5b",
+    "category": "shoes",
+    "image": "/static/uploads/91b90e2e02ec4ef8a21d96dfd2e865b8.jpg"
+  }
+]

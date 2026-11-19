@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closet - Outfit Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>closet<span>.</span></h1>
+        <p>Your wardrobe, reimagined.</p>
+    </header>
+
+    <main>
+        <nav>
+            <button class="tab active" id="outfitTab">Outfits</button>
+            <button class="tab" id="wardrobeTab">My wardrobe</button>
+        </nav>
+
+        <section id="outfitPage">
+            <div class="section-heading">
+                <h2>Your next outfit</h2>
+                <p>Swipe to discover something new.</p>
+            </div>
+
+            <div class="outfit-card" id="outfitCard">
+                <div class="clothing-slot">
+                    <span>TOP</span>
+                    <img id="topImage" alt="Top">
+                    <button onclick="replaceItem('top')">Change</button>
+                </div>
+
+                <div class="clothing-slot">
+                    <span>BOTTOMS</span>
+                    <img id="bottomImage" alt="Bottoms">
+                    <button onclick="replaceItem('bottom')">Change</button>
+                </div>
+
+                <div class="clothing-slot">
+                    <span>SHOES</span>
+                    <img id="shoesImage" alt="Shoes">
+                    <button onclick="replaceItem('shoes')">Change</button>
+                </div>
+            </div>
+
+            <div class="outfit-controls">
+                <button id="previousButton">←</button>
+                <button id="generateButton">Generate outfit</button>
+                <button id="nextButton">→</button>
+            </div>
+
+            <p id="message">Add clothes to your wardrobe to get started.</p>
+        </section>
+
+        <section id="wardrobePage" hidden>
+            <div class="section-heading">
+                <h2>Your wardrobe</h2>
+                <p>Upload photos of your clothes.</p>
+            </div>
+
+           <form id="uploadForm">
+    <h3>Add clothes to your wardrobe</h3>
+
+    <label for="photo">Choose an existing photo</label>
+    <input type="file" id="photo" accept="image/*">
+
+    <label for="cameraPhoto">Take a photo</label>
+    <input
+        type="file"
+        id="cameraPhoto"
+        accept="image/*"
+        capture="environment"
+    >
+
+    <label for="category">Category</label>
+    <select id="category">
+        <option value="top">Top</option>
+        <option value="bottom">Bottoms</option>
+        <option value="shoes">Shoes</option>
+    </select>
+
+    <button type="submit">Add to wardrobe</button>
+</form>
+            <div id="wardrobeGrid"></div>
+        </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
